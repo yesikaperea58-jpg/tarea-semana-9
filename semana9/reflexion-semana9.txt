@@ -1,0 +1,8 @@
+Es importante que una plataforma tecnológica funcione de manera estable porque las comunidades dependen de ella para acceder a servicios sin interrupciones.
+Si el servidor falla, los usuarios pueden perder información o no poder realizar tareas importantes.
+La estabilidad ayuda a que las personas confíen en el sistema y lo usen con tranquilidad.
+La seguridad también es clave porque protege datos personales y evita accesos no autorizados.
+Un servidor bien administrado permite detectar problemas a tiempo y corregirlos antes de que afecten a todos.
+Los logs ayudan a revisar qué ocurrió cuando aparece una falla o un comportamiento extraño.
+El monitoreo constante mejora la disponibilidad del servicio y reduce tiempos de inactividad.
+Por eso, mantener un servidor seguro y estable es fundamental para cualquier plataforma comunitaria o digital.
